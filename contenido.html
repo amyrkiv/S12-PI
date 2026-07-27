@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contenido - APELLIDO1 APELLIDO2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo-box">
+      <img src="logo-unein.png" alt="Logo de la institución">
+      <h1>Contenido del tema</h1>
+    </div>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="#investigacion">Investigación</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#fuentes-contenido">Fuentes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Color de las sustancias y absorción de luz.</h2>
+      <p> Las plantas responden a la calidad que sería: color y longitud de onda como a la cantidad de 
+        la radiación solar. Esta interacción es un factor clave en la competencia e interferencia entre cultivos y arvenses (maleza).  A nivel fisiológico, los pigmentos como: clorofilas y carotenoides determinan qué porciones del espectro lumínico son absorbidas para la fotosíntesis, mientras que el paso de la luz a través del follaje altera la proporción. 
+        Esta variación en la calidad de la luz actúa como una señal de alerta temprana que desencadena respuestas de escape a la sombra en las plantas vecinas, intensificando la lucha por la captación óptima de la energía solar.  
+
+      </p>
+      <button onclick="volverInicio()">Volver a la página principal</button>
+    </section>
+
+    <section id="investigacion">
+      <h2>Investigación del tema</h2>
+      <p>
+        Comportamiento de la luz: Las hojas de las plantas absorben principalmente la luz azul y roja de la Radiación Fotosintéticamente 
+        Activa (RFA), pero reflejan la luz verde y la del rojo lejano (RL), creando un espectro de sombra característico.
+      </p>Detección temprana: La relación entre la luz roja y el rojo lejano es la señal clave que define la sombra entre plantas.
+
+      Mecanismo de anticipación: Los entrenudos de las plantas captan tempranamente esta señal, lo que permite detectar presencia de plantas vecinas antes de que ocurra un sombreado directo.
+      Implicación ecológica y agronómica: Este sistema es mediado por fotorreceptores como los fitocromos, alterando drásticamente el desarrollo y la arquitectura final tanto de los cultivos
+
+      <div class="science-image">
+        <h3>Imagen del tema</h3>
+        <img src="proceso.PNG" class="image-21" alt="Imagen relacionada con el tema seleccionado">
+        <p><strong>Punto adicional:</strong> esta imagen está centrada y configurada al 00% del ancho.</p>
+      </div>
+    </section>
+
+    <section id="preguntas">
+      <h2>Preguntas generales del contenido</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Pregunta 1</h3>
+          <p><strong>¿Qué es el tema seleccionado y cuáles son sus características principales?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta1')">Mostrar respuesta</button>
+          <div id="respuesta1" class="answer">
+            Color de las sustancias y absorción de luz
+            Es un fenómeno físico-químico que explica por qué percibimos los objetos con un color determinado, depende de cómo la materia interactúa con la radiación electromagnética, específicamente con la luz visible. 
+            Características principales: Relación Inversa (Color Complementario), Dependencia de la Estructura Química, Selectividad de la Longitud de Onda
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Pregunta 2</h3>
+          <p><strong>¿Por qué es importante y en qué situaciones se aplica?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta2')">Mostrar respuesta</button>
+          <div id="respuesta2" class="answer">
+            Importancia del tema: Este fenómeno es fundamental porque permite identificar y analizar la materia sin destruirla. 
+            Ejemplos de uso en la vida real.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Pregunta 3</h3>
+          <p><strong>¿Cómo se relaciona este tema con la Física y la Química?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta3')">Mostrar respuesta</button>
+          <div id="respuesta3" class="answer">
+            La Física se encarga de estudiar la luz como energía y onda, analiza cómo la luz se propaga, se refleja y se transmite a través de los cuerpos.
+            La Química se encarga de estudiar la estructura de la materia, determina qué órbitas y niveles de energía tienen los electrones de una sustancia según sus enlaces químicos.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fuentes-contenido">
+      <h2>Fuentes consultadas para contenido.html</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Tema consultado</th>
+            <th>Autor o institución</th>
+            <th>Fecha</th>
+            <th>Enlace</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Importancia de la calidad de la luz entre las plantas arvenses-cultivo
+</td>
+            <td>Yaisys Blanco-Valdés</td>
+            <td>2019, Octubre-Diciembre
+</td>
+            <td><a href="#" target="_blank">https://www.redalyc.org/journal/1932/193263189009/193263189009.pdf</a></td>
+          </tr>
+          <tr>
+            <td>Importancia de la calidad de la luz entre las plantas arvenses-cultivo</td>
+            <td>Yaisys Blanco-Valdés</td>
+            <td>2019</td>
+            <td><a href="#" target="_blank">https://www.redalyc.org/journal/1932/193263189009/193263189009.pdf
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto Interdisciplinario de Programación, Física y Química | Página de contenido</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
